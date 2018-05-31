@@ -10,3 +10,8 @@ These are the things that still aren't right with the current conversion scripts
 4. Figure and Section cross references don't work, although Chapter cross references do.  Could be a problem with the \label conversion.
 5. References to URLs in the text do not need to be expanded (since they can just be clicked on) and, besides, long URLs mess with line breaks.
 6. Some fixed-width text does not convert correctly--text with "\_" retain the backslash.
+7. Tables need column width adjustments.
+8. Figures need scaling adjustments.
+9. Cross references to programs don't work.
+10. Called out lines in program text need to be redone using the AsciiDoc callout feature.
+11. Incorrect formatting at "The asterisk".
