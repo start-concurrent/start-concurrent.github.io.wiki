@@ -15,3 +15,4 @@ These are the things that still aren't right with the current conversion scripts
 9. Cross references to programs don't work.
 10. Called out lines in program text need to be redone using the AsciiDoc callout feature.
 11. Incorrect formatting at "The asterisk".
+12. The formatting of fixed-width text could look better.
